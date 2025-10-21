@@ -26,7 +26,7 @@ A simple chatbot built with **Streamlit**, **LangChain**, and **OpenAI** that al
 
 1. **Clone this repository**
    ```bash
-   git clone https://github.com/<your-username>/pdf-chatbot-streamlit.git
+   https://github.com/Sravanisekhar/pdf-chatbot-streamlit.git
    cd pdf-chatbot-streamlit
 
 2. **Create and Activate the virtual environment**
